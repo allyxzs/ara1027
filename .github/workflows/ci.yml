@@ -1,0 +1,18 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - run: chmod +x bin/ara1027
+      - name: Tests, demo, atlas example and chart diff
+        run: make check
+      - name: Demo output
+        run: ./bin/ara1027 demo
+      - name: Main command on the example
+        run: ./bin/ara1027 atlas exemplo/parcelas.json --type Latosol
