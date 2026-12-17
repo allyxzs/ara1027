@@ -1,0 +1,14 @@
+#!/bin/sh
+# Launcher for ARA 1027 — Soil Atlas.
+# Uses the release binary if it already exists; otherwise builds and runs
+# with cargo. No external crates are downloaded.
+set -eu
+RAIZ=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
+BIN="$RAIZ/target/release/ara1027"
+if [ -x "$BIN" ]; then
+  exec "$BIN" "$@"
+fi
+PATH="$HOME/.cargo/bin:$PATH"
+export PATH
+cd "$RAIZ"
+exec cargo run --release --quiet -- "$@"
