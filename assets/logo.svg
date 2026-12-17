@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <rect width="256" height="256" rx="52" fill="#171208"/>
+  <rect x="28" y="28" width="200" height="200" rx="36" fill="none" stroke="#d9a441" stroke-width="5"/>
+  <!-- soil horizons: pedological profile -->
+  <path d="M48 78 Q96 60 128 74 T208 70 L208 108 L48 108 Z" fill="#5d6b4a"/>
+  <path d="M48 108 L208 108 L208 140 Q160 128 116 140 T48 136 Z" fill="#a8542a"/>
+  <path d="M48 140 Q104 128 150 140 T208 138 L208 172 L48 172 Z" fill="#c98f4e"/>
+  <path d="M48 172 L208 172 L208 208 L48 208 Z" fill="#7d6a3a"/>
+  <!-- parcel grid lines -->
+  <g stroke="#f3e5c8" stroke-width="3" opacity="0.55">
+    <line x1="101" y1="52" x2="101" y2="208"/>
+    <line x1="155" y1="52" x2="155" y2="208"/>
+  </g>
+  <!-- location pin over the profile -->
+  <circle cx="128" cy="66" r="17" fill="#e8b34b"/>
+  <circle cx="128" cy="66" r="7" fill="#241703"/>
+  <path d="M116 78 L128 102 L140 78 Z" fill="#e8b34b"/>
+</svg>
